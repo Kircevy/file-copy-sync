@@ -1,0 +1,9 @@
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/file_copy_sync.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/edit_cache.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/rebuild_cache.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/list_install_components.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/install.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/install/local.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/install/strip.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/file_copy_sync_autogen_timestamp_deps.dir
+/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/file_copy_sync_autogen.dir
