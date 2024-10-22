@@ -73,6 +73,30 @@ build CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o: CXX_COMPILER__file_copy_sy
   OBJECT_DIR = CMakeFiles/file_copy_sync.dir
   OBJECT_FILE_DIR = CMakeFiles/file_copy_sync.dir
 
+build CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o: CXX_COMPILER__file_copy_sync_unscanned_Debug /home/kirvecy/qt-Project/file_copy_sync/backupmanager.cpp || cmake_object_order_depends_target_file_copy_sync
+  DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB
+  DEP_FILE = CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fcolor-diagnostics -fPIC
+  INCLUDES = -I/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/mkspecs/linux-g++ -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui
+  OBJECT_DIR = CMakeFiles/file_copy_sync.dir
+  OBJECT_FILE_DIR = CMakeFiles/file_copy_sync.dir
+
+build CMakeFiles/file_copy_sync.dir/settings.cpp.o: CXX_COMPILER__file_copy_sync_unscanned_Debug /home/kirvecy/qt-Project/file_copy_sync/settings.cpp || cmake_object_order_depends_target_file_copy_sync
+  DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB
+  DEP_FILE = CMakeFiles/file_copy_sync.dir/settings.cpp.o.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fcolor-diagnostics -fPIC
+  INCLUDES = -I/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/mkspecs/linux-g++ -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui
+  OBJECT_DIR = CMakeFiles/file_copy_sync.dir
+  OBJECT_FILE_DIR = CMakeFiles/file_copy_sync.dir
+
+build CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o: CXX_COMPILER__file_copy_sync_unscanned_Debug /home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp || cmake_object_order_depends_target_file_copy_sync
+  DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB
+  DEP_FILE = CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o.d
+  FLAGS = -DQT_QML_DEBUG -g -std=gnu++17 -fcolor-diagnostics -fPIC
+  INCLUDES = -I/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include -isystem /home/kirvecy/Qt/6.6.3/gcc_64/mkspecs/linux-g++ -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets -isystem /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui
+  OBJECT_DIR = CMakeFiles/file_copy_sync.dir
+  OBJECT_FILE_DIR = CMakeFiles/file_copy_sync.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target file_copy_sync
@@ -81,7 +105,7 @@ build CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o: CXX_COMPILER__file_copy_sy
 #############################################
 # Link the executable file_copy_sync
 
-build file_copy_sync: CXX_EXECUTABLE_LINKER__file_copy_sync_Debug CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o CMakeFiles/file_copy_sync.dir/main.cpp.o CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o | /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Widgets.so.6.6.3 /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Gui.so.6.6.3 /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Core.so.6.6.3 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so || file_copy_sync_autogen file_copy_sync_autogen_timestamp_deps
+build file_copy_sync: CXX_EXECUTABLE_LINKER__file_copy_sync_Debug CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o CMakeFiles/file_copy_sync.dir/main.cpp.o CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o CMakeFiles/file_copy_sync.dir/settings.cpp.o CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o | /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Widgets.so.6.6.3 /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Gui.so.6.6.3 /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Core.so.6.6.3 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so || file_copy_sync_autogen file_copy_sync_autogen_timestamp_deps
   FLAGS = -DQT_QML_DEBUG -g
   LINK_LIBRARIES = -Wl,-rpath,/home/kirvecy/Qt/6.6.3/gcc_64/lib:  /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Widgets.so.6.6.3  /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Gui.so.6.6.3  /home/kirvecy/Qt/6.6.3/gcc_64/lib/libQt6Core.so.6.6.3  /usr/lib/x86_64-linux-gnu/libGLX.so  /usr/lib/x86_64-linux-gnu/libOpenGL.so
   OBJECT_DIR = CMakeFiles/file_copy_sync.dir

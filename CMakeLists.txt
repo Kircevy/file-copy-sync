@@ -26,6 +26,9 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(file_copy_sync
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+	backupmanager.h backupmanager.cpp
+	settings.h settings.cpp
+	syncmanager.h syncmanager.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET file_copy_sync APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
