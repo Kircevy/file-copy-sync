@@ -22,11 +22,11 @@ bool Settings::isAutoBackupEnabled() const {
     return settings->value("auto_backup_enabled", false).toBool();
 }
 
-void Settings::setAutoBackupTime(const QTime &time) {  // 使用 QTime
+void Settings::setAutoBackupTime(const QTime &time) {
     settings->setValue("auto_backup_time", time);
 }
 
-QTime Settings::getAutoBackupTime() const {  // 使用 QTime
+QTime Settings::getAutoBackupTime() const {
     return settings->value("auto_backup_time", QTime()).toTime();
 }
 

@@ -165,7 +165,7 @@ void MainWindow::onBackupButtonClicked() {
 void MainWindow::onSyncButtonClicked() {
     // 在这里实现同步文件的功能
     qDebug() << "同步文件功能尚未实现";
-    // 你可以在这里添加代码来实现同步文件的功能
+
 }
 
 void MainWindow::onAutoBackupCheckBoxToggled(bool checked) {

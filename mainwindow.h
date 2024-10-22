@@ -9,7 +9,7 @@
 #include <QVBoxLayout>
 #include <QProgressBar>
 #include <QTimer>
-#include <QTimeEdit>  // 添加这一行
+#include <QTimeEdit>
 #include <QSpinBox>
 #include "backupmanager.h"
 #include "settings.h"
@@ -24,8 +24,8 @@ public:
 private slots:
     void onBrowseSource();
     void onBrowseTarget();
-    void onBackupButtonClicked();
-    void onSyncButtonClicked();  // 新增的槽函数
+    void onBackupButtonClicked(); // 同步按钮点击槽函数
+    void onSyncButtonClicked();  // 同步按钮点击槽函数
     void onAutoBackupTimer();
     void updateProgress(int progress);
     void onAutoBackupCheckBoxToggled(bool checked);
@@ -39,12 +39,12 @@ private:
     QPushButton *browseSourceButton;
     QPushButton *browseTargetButton;
     QPushButton *backupButton;
-    QPushButton *syncButton;  // 新增的按钮
+    QPushButton *syncButton;
     QCheckBox *autoBackupCheckBox;
-    QTimeEdit *autoBackupTimeEdit;  // 使用 QTimeEdit
+    QTimeEdit *autoBackupTimeEdit;
     QTimer *autoBackupTimer;
     QProgressBar *progressBar;
-    QSpinBox *maxThreadsSpinBox;  // 添加最大线程数选择框
+    QSpinBox *maxThreadsSpinBox;  // 最大线程数选择框
     QWidget *backupWidget;
 
     void createUI();

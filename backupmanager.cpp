@@ -1,9 +1,8 @@
 #include "backupmanager.h"
-#include <QFile>  // 添加 QFile 头文件
-#include <QDataStream>  // 如果你需要使用 QDataStream
-#include <QDebug>  // 确保包含了 QDebug
-#include <QCryptographicHash>  // 如果你需要使用 QCryptographicHash
-
+#include <QFile>
+#include <QDataStream>
+#include <QDebug>
+#include <QCryptographicHash>
 
 BackupManager::BackupManager(QObject *parent)
     : QObject(parent), totalFiles(0), copiedFiles(0), maxThreads(4) {}
