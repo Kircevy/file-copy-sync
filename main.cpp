@@ -1,23 +1,22 @@
-#include "mainwindow.h"
-
 #include <QApplication>
-#include <QLocale>
-#include <QTranslator>
+#include "mainwindow.h"
+#include "settings.h"
 
-int main(int argc, char *argv[])
-{
-    QApplication a(argc, argv);
+int main(int argc, char *argv[]) {
+    QApplication app(argc, argv);
 
-    QTranslator translator;
-    const QStringList uiLanguages = QLocale::system().uiLanguages();
-    for (const QString &locale : uiLanguages) {
-        const QString baseName = "file_copy_sync_" + QLocale(locale).name();
-        if (translator.load(":/i18n/" + baseName)) {
-            a.installTranslator(&translator);
-            break;
-        }
-    }
-    MainWindow w;
-    w.show();
-    return a.exec();
+    // 打印调试信息
+    qDebug() << "Starting the application...";
+
+    Settings settings("MyCompany", "FileBackupTool");
+    MainWindow mainWindow;
+
+    // 打印调试信息
+    qDebug() << "MainWindow created, showing now...";
+
+    mainWindow.show();
+
+    // 启动事件循环
+    return app.exec();
 }
+
