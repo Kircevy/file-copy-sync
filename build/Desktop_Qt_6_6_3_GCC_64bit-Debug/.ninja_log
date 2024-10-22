@@ -1,0 +1,13 @@
+# ninja log v6
+1031	6365	1729495312836206866	CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o	392b48cdd800d63b
+1022	6173	1729495312822206848	CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o	eb2d0b90f3596f3c
+6590	7429	1729495318394214236	file_copy_sync	4f745925c150a26b
+80	1017	1729495312798206816	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
+80	1017	1729495312798206816	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/timestamp	cd9887035fe46723
+1027	6590	1729495312828206856	CMakeFiles/file_copy_sync.dir/main.cpp.o	923e210bbcf61f2b
+80	1017	1729495312798206816	file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
+80	1017	1729495312798206816	file_copy_sync_autogen/timestamp	cd9887035fe46723
+3	85	1729495450260421043	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
+86	643	1729495450833422063	build.ninja	bb6a5cb2a2d8d163
+2	77	1729495450865422120	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
+6	67	1729495498411510127	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
