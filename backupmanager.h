@@ -46,4 +46,4 @@ private:
 
     static void* fileCopyThread(void* arg);
 };
-#endif
+#endif // BACKUPMANAGER_H

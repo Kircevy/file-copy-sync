@@ -199,6 +199,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qwidget.h \
   /home/kirvecy/qt-Project/file_copy_sync/backupmanager.h \
   /home/kirvecy/qt-Project/file_copy_sync/settings.h \
+  /home/kirvecy/qt-Project/file_copy_sync/syncmanager.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
