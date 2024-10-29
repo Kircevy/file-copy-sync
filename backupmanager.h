@@ -31,6 +31,10 @@ public:
 signals:
     void progressUpdated(int progress);
     void finished();
+    void logMessage(const QString &message);  // 新增日志消息信号
+
+public slots:
+
 
 private:
     void copyFile(const std::string &source, const std::string &target, bool useMultiThread);
@@ -41,8 +45,8 @@ private:
     QByteArray getFileChecksum(const std::string &filePath);
     int totalFiles;
     int copiedFiles;
-    int maxThreads; // 添加最大nAutoBacku线程数成员变量
-
+    int maxThreads;
+    void emitFinished();
 
     static void* fileCopyThread(void* arg);
 };

@@ -4,6 +4,7 @@
 #include <QDebug>
 #include <QCryptographicHash>
 
+
 BackupManager::BackupManager(QObject *parent)
     : QObject(parent), totalFiles(0), copiedFiles(0), maxThreads(4) {}
 
@@ -20,6 +21,19 @@ void BackupManager::setMaxThreads(int maxThreads) {
  *
  */
 void BackupManager::startBackup(const QString &sourceDir, const QString &targetDir, bool incremental) {
+    emit progressUpdated(0);
+    // 记录开始备份的日志
+    emit logMessage("开始备份");
+    emit logMessage("源目录: " + sourceDir);
+    emit logMessage("目标目录: " + targetDir);
+    QString increment = "";
+    if(incremental){
+        increment= "true";
+    }else{
+        increment= "false";
+    }
+    emit logMessage("增量备份: " + increment);
+
     //如果要创建的目录已经存在，则不会报错
     if (!createDirectoryIfNotExists(targetDir.toStdString())) {
         std::cerr << "Failed to create target directory: " << targetDir.toStdString() << std::endl;
@@ -33,6 +47,14 @@ void BackupManager::startBackup(const QString &sourceDir, const QString &targetD
     copyDirectory(sourceDir.toStdString(), targetDir.toStdString(), incremental);
 
     emit progressUpdated(100); // 完成时进度为100%
+
+    // 使用异步方式发送 finished 信号
+    QMetaObject::invokeMethod(this, "emitFinished", Qt::QueuedConnection);
+    // 记录备份完成的日志
+    emit logMessage("备份任务已完成！");
+}
+
+void BackupManager::emitFinished() {
     emit finished();
 }
 
@@ -118,6 +140,7 @@ void BackupManager::copyFile(const std::string &source, const std::string &targe
         }
 
     }
+
 }
 
 //线程入口点，根据传入的偏移量设置文件指针位置
@@ -219,6 +242,8 @@ void BackupManager::copyDirectory(const std::string &source, const std::string &
     }
 
     closedir(dir);
+    // 记录文件拷贝完成的日志
+    emit logMessage("文件拷贝完成: " + QString::fromStdString(source));
 }
 
 //记录要拷贝目录下文件的总数
@@ -275,4 +300,12 @@ QByteArray BackupManager::getFileChecksum(const std::string &filePath){
         std::cerr << "Failed to open file for checksum:" << filePath << " - " << strerror(errno) << std::endl;
         return QByteArray();
     }
+
+    QCryptographicHash hash(QCryptographicHash::Md5);
+    if (hash.addData(&file)) {
+        return hash.result().toHex();
+    }
+
+    return QByteArray();
 }
+

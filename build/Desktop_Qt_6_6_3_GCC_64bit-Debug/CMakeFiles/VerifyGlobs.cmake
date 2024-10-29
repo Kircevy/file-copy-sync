@@ -51,6 +51,7 @@ set(OLD_GLOB
   "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/settings.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp"
+  "/home/kirvecy/qt-Project/file_copy_sync/taskmanager.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
@@ -75,6 +76,7 @@ set(OLD_GLOB
   "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.h"
   "/home/kirvecy/qt-Project/file_copy_sync/settings.h"
   "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.h"
+  "/home/kirvecy/qt-Project/file_copy_sync/taskmanager.h"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

@@ -7,41 +7,61 @@ SyncManager::SyncManager(QObject *parent)
     : QObject(parent), totalFiles(0), copiedFiles(0), maxThreads(4) {}
 
 void SyncManager::startSync(const QString &dirA, const QString &dirB, bool resolveConflicts) {
+    // 记录开始同步的日志
+    emit logMessage("开始同步");
+    emit logMessage("同步目录: " + dirA);
+    emit logMessage("待同步目录: " + dirB);
+    QString Conflicts = "";
+    if(resolveConflicts){
+        Conflicts= "true";
+    }else{
+        Conflicts= "false";
+    }
+    emit logMessage("反向同步: " + Conflicts);
+
     totalFiles = calculateTotalFiles(dirA.toStdString()) + calculateTotalFiles(dirB.toStdString());
     copiedFiles = 0;
 
+
     copyDirectory(dirA.toStdString(), dirB.toStdString(), resolveConflicts);
 
-    emit progressUpdated(100); // 完成时进度为100%
+    emit progressSyncUpdated(100); // 完成时进度为100%
+    // 使用异步方式发送 finished 信号
+    QMetaObject::invokeMethod(this, "emitFinished", Qt::QueuedConnection);
+    // 记录同步完成的日志
+    emit logMessage("同步任务已完成！");
+}
+
+void SyncManager::emitFinished() {
     emit finished();
 }
 
 // 拷贝文件
 void SyncManager::copyFile(const std::string &source, const std::string &target, bool useMultiThread) {
     if (useMultiThread) {
+        // 多线程拷贝大文件
         // 复用 BackupManager 中的多线程拷贝逻辑
     } else {
         // 单线程拷贝
         int src_fd = open(source.c_str(), O_RDONLY);
         if (src_fd == -1) {
-            std::cerr << "无法打开源文件: " << source << " - " << strerror(errno) << std::endl;
+            std::cerr << "Failed to open source file: " << source << " - " << strerror(errno) << std::endl;
             return;
         }
 
         int dst_fd = open(target.c_str(), O_WRONLY | O_CREAT | O_TRUNC, S_IRUSR | S_IWUSR);
         if (dst_fd == -1) {
             close(src_fd);
-            std::cerr << "无法打开目标文件: " << target << " - " << strerror(errno) << std::endl;
+            std::cerr << "Failed to open target file: " << target << " - " << strerror(errno) << std::endl;
             return;
         }
 
         char buffer[4096];
         ssize_t bytesRead;
 
-        //边读边写，如果读取的字节不等于写入的字节，则返回
         while ((bytesRead = read(src_fd, buffer, sizeof(buffer))) > 0) {
             if (write(dst_fd, buffer, bytesRead) != bytesRead) {
-                std::cerr << "无法写入到目标文件: " << target << " - " << strerror(errno) << std::endl;
+                std::cerr << "Failed to write to target file: " << target << " - " << strerror(errno) << std::endl;
                 close(src_fd);
                 close(dst_fd);
                 return;
@@ -49,7 +69,7 @@ void SyncManager::copyFile(const std::string &source, const std::string &target,
         }
 
         if (bytesRead == -1) {
-            std::cerr << "无法读取源文件: " << source << " - " << strerror(errno) << std::endl;
+            std::cerr << "Failed to read from source file: " << source << " - " << strerror(errno) << std::endl;
         }
 
         close(src_fd);
@@ -58,9 +78,12 @@ void SyncManager::copyFile(const std::string &source, const std::string &target,
         ++copiedFiles;
         if (totalFiles != 0) {
             int progress = (copiedFiles * 100) / totalFiles;
-            emit progressUpdated(progress);
+            emit progressSyncUpdated(progress);
         }
     }
+
+    // 记录文件同步完成的日志
+    emit logMessage("文件同步完成: " + QString::fromStdString(source));
 }
 
 // 线程入口点
@@ -74,7 +97,7 @@ void SyncManager::copyDirectory(const std::string &dirA, const std::string &dirB
     // 打开源目录
     DIR *dir = opendir(dirA.c_str());
     if (!dir) {
-        std::cerr << "无法打开目录: " << dirA << " - " << strerror(errno) << std::endl;
+        std::cerr << "Failed to open directory: " << dirA << " - " << strerror(errno) << std::endl;
         return;
     }
 
@@ -84,7 +107,6 @@ void SyncManager::copyDirectory(const std::string &dirA, const std::string &dirB
             continue;
         }
 
-        //合并成完整路径
         std::string filePathA = dirA + "/" + entry->d_name;
         std::string filePathB = dirB + "/" + entry->d_name;
 
@@ -93,7 +115,7 @@ void SyncManager::copyDirectory(const std::string &dirA, const std::string &dirB
 
         if (S_ISDIR(fileInfoA.st_mode)) {
             if (!createDirectoryIfNotExists(filePathB)) {
-                std::cerr << "无法创建目录: " << filePathB << std::endl;
+                std::cerr << "Failed to create directory: " << filePathB << std::endl;
                 continue;
             }
             copyDirectory(filePathA, filePathB, resolveConflicts);
@@ -107,7 +129,8 @@ void SyncManager::copyDirectory(const std::string &dirA, const std::string &dirB
                         getFileChecksum(filePathA) != getFileChecksum(filePathB)) {
 
                         if (resolveConflicts) {
-                            // 如果resolveConflicts为true则A同步B
+                            // 冲突解决逻辑
+                            // 可以选择询问用户或总是使用较新的文件等
                             copyFile(filePathA, filePathB, false);
                         }else{
                             // 直接覆盖
