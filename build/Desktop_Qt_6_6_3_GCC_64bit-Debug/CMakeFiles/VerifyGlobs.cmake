@@ -45,6 +45,7 @@ set(OLD_GLOB
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/3.29.3/CompilerIdCXX/CMakeCXXCompilerId.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_backupmanager.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_mainwindow.cpp"
+  "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_syncmanager.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/main.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp"

@@ -1,0 +1,5 @@
+# 构建相关的临时文件
+build/*.log
+build/*.deps
+build/*.prev
+build/*.json
