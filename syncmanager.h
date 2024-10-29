@@ -21,8 +21,13 @@ public:
     void startSync(const QString &dirA, const QString &dirB, bool resolveConflicts);
 
 signals:
-    void progressUpdated(int progress);
+    void progressSyncUpdated(int progress);
     void finished();
+    void logMessage(const QString &message);  // 新增日志消息信号
+
+
+public slots:
+
 
 private:
     struct FileCopyArgs {
@@ -39,6 +44,7 @@ private:
     struct stat getFileStat(const std::string &filePath);
     QByteArray getFileChecksum(const std::string &filePath);
     static void* fileCopyThread(void* arg);
+    void emitFinished();
 
     int totalFiles;
     int copiedFiles;

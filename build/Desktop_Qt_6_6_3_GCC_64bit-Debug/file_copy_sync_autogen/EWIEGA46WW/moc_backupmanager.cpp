@@ -42,16 +42,20 @@ constexpr auto qt_meta_stringdata_CLASSBackupManagerENDCLASS = QtMocHelpers::str
     "progressUpdated",
     "",
     "progress",
-    "finished"
+    "finished",
+    "logMessage",
+    "message"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSBackupManagerENDCLASS_t {
-    uint offsetsAndSizes[10];
+    uint offsetsAndSizes[14];
     char stringdata0[14];
     char stringdata1[16];
     char stringdata2[1];
     char stringdata3[9];
     char stringdata4[9];
+    char stringdata5[11];
+    char stringdata6[8];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSBackupManagerENDCLASS_t::offsetsAndSizes) + ofs), len 
@@ -61,13 +65,17 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSBackupManagerENDCLASS_t qt_meta
         QT_MOC_LITERAL(14, 15),  // "progressUpdated"
         QT_MOC_LITERAL(30, 0),  // ""
         QT_MOC_LITERAL(31, 8),  // "progress"
-        QT_MOC_LITERAL(40, 8)   // "finished"
+        QT_MOC_LITERAL(40, 8),  // "finished"
+        QT_MOC_LITERAL(49, 10),  // "logMessage"
+        QT_MOC_LITERAL(60, 7)   // "message"
     },
     "BackupManager",
     "progressUpdated",
     "",
     "progress",
-    "finished"
+    "finished",
+    "logMessage",
+    "message"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -79,20 +87,22 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSBackupManagerENDCLASS[] = {
       12,       // revision
        0,       // classname
        0,    0, // classinfo
-       2,   14, // methods
+       3,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
        0,       // flags
-       2,       // signalCount
+       3,       // signalCount
 
  // signals: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    1,   26,    2, 0x06,    1 /* Public */,
-       4,    0,   29,    2, 0x06,    3 /* Public */,
+       1,    1,   32,    2, 0x06,    1 /* Public */,
+       4,    0,   35,    2, 0x06,    3 /* Public */,
+       5,    1,   36,    2, 0x06,    4 /* Public */,
 
  // signals: parameters
     QMetaType::Void, QMetaType::Int,    3,
     QMetaType::Void,
+    QMetaType::Void, QMetaType::QString,    6,
 
        0        // eod
 };
@@ -110,7 +120,10 @@ Q_CONSTINIT const QMetaObject BackupManager::staticMetaObject = { {
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         QtPrivate::TypeAndForceComplete<int, std::false_type>,
         // method 'finished'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'logMessage'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>
     >,
     nullptr
 } };
@@ -123,6 +136,7 @@ void BackupManager::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         switch (_id) {
         case 0: _t->progressUpdated((*reinterpret_cast< std::add_pointer_t<int>>(_a[1]))); break;
         case 1: _t->finished(); break;
+        case 2: _t->logMessage((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
         default: ;
         }
     } else if (_c == QMetaObject::IndexOfMethod) {
@@ -138,6 +152,13 @@ void BackupManager::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
             using _t = void (BackupManager::*)();
             if (_t _q_method = &BackupManager::finished; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
                 *result = 1;
+                return;
+            }
+        }
+        {
+            using _t = void (BackupManager::*)(const QString & );
+            if (_t _q_method = &BackupManager::logMessage; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+                *result = 2;
                 return;
             }
         }
@@ -163,13 +184,13 @@ int BackupManager::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 3)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 3;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 3)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 3;
     }
     return _id;
 }
@@ -185,5 +206,12 @@ void BackupManager::progressUpdated(int _t1)
 void BackupManager::finished()
 {
     QMetaObject::activate(this, &staticMetaObject, 1, nullptr);
+}
+
+// SIGNAL 2
+void BackupManager::logMessage(const QString & _t1)
+{
+    void *_a[] = { nullptr, const_cast<void*>(reinterpret_cast<const void*>(std::addressof(_t1))) };
+    QMetaObject::activate(this, &staticMetaObject, 2, _a);
 }
 QT_WARNING_POP

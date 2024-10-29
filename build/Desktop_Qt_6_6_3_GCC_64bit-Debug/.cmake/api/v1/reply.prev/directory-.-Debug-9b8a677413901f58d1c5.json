@@ -17,7 +17,11 @@
 			{
 				"command" : 0,
 				"file" : 0,
+<<<<<<<< HEAD:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply.prev/directory-.-Debug-b5a3b7b147b8f0e8f600.json
 				"line" : 72,
+========
+				"line" : 73,
+>>>>>>>> devC:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply/directory-.-Debug-9b8a677413901f58d1c5.json
 				"parent" : 0
 			}
 		]

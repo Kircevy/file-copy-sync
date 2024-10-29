@@ -1,16 +1,22 @@
 /home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_mainwindow.cpp: /home/kirvecy/qt-Project/file_copy_sync/mainwindow.h \
   /home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/moc_predefs.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QCryptographicHash \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QDeadlineTimer \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QMutex \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QObject \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QPair \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QQueue \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QSettings \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QString \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QTime \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QTimer \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QVector \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QWaitCondition \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20functional.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20memory.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20type_traits.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q23utility.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qabstractitemmodel.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qalgorithms.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qanystringview.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qarraydata.h \
@@ -41,8 +47,10 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdatastream.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdatetime.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdeadlinetimer.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdebug.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdir.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qelapsedtimer.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qexceptionhandling.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfile.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfiledevice.h \
@@ -59,6 +67,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qhashfunctions.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiodevice.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiodevicebase.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qitemselectionmodel.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiterable.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiterator.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qlatin1stringview.h \
@@ -73,6 +82,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qmetacontainer.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qmetatype.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qminmax.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qmutex.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qnamespace.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qnumeric.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qobject.h \
@@ -83,6 +93,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qpair.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qpoint.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qprocessordetection.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qqueue.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qrect.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qrefcount.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qregularexpression.h \
@@ -123,6 +134,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtnoop.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtresource.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtsan_impl.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qttranslation.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qttypetraits.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtversion.h \
@@ -135,6 +147,7 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qvarlengtharray.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qvector.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qversiontagging.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qwaitcondition.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qxptype_traits.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qaction.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qbitmap.h \
@@ -167,18 +180,26 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qvalidator.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qwindowdefs.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QCheckBox \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QComboBox \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QFileDialog \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QLineEdit \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QListWidget \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QMainWindow \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QProgressBar \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QPushButton \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QSpinBox \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QTextEdit \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QTimeEdit \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QVBoxLayout \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractitemview.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractslider.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qboxlayout.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qcheckbox.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qcombobox.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qdialog.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qfiledialog.h \
@@ -187,12 +208,20 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlayout.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlayoutitem.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlineedit.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlistview.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlistwidget.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qmainwindow.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qprogressbar.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qpushbutton.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qrubberband.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qslider.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qspinbox.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qstyle.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qstyleoption.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtabbar.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtabwidget.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtextedit.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -200,6 +229,7 @@
   /home/kirvecy/qt-Project/file_copy_sync/backupmanager.h \
   /home/kirvecy/qt-Project/file_copy_sync/settings.h \
   /home/kirvecy/qt-Project/file_copy_sync/syncmanager.h \
+  /home/kirvecy/qt-Project/file_copy_sync/taskmanager.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \

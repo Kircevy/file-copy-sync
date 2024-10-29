@@ -1,39 +1,15 @@
 # ninja log v6
-<<<<<<< HEAD
-7047	7135	1729562213587588805	CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o	c1712e5ce56e9f3c
-4	189	1729562206540773737	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
-6729	9193	1729562213268552110	CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o	40ae1f6b676edcb7
-9193	9625	1729562215732835089	file_copy_sync	d4b57797ae02bd80
-1074	6805	1729562207613898465	CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o	392b48cdd800d63b
-193	1070	1729562207598896722	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-1070	6729	1729562207609898000	CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o	eb2d0b90f3596f3c
-193	1070	1729562207598896722	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/timestamp	cd9887035fe46723
-6805	8923	1729562213345560967	CMakeFiles/file_copy_sync.dir/settings.cpp.o	b41a5b276434f2ce
-1071	7047	1729562207609898000	CMakeFiles/file_copy_sync.dir/main.cpp.o	923e210bbcf61f2b
-193	1070	1729562207598896722	file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-86	643	1730213005494042921	build.ninja	bb6a5cb2a2d8d163
-193	1070	1729562207598896722	file_copy_sync_autogen/timestamp	cd9887035fe46723
-=======
-7391	10781	1729644814492490118	CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o	c1712e5ce56e9f3c
-4	112	1729645828108595094	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
-7267	10689	1729644814373492530	CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o	40ae1f6b676edcb7
-10781	11197	1729644817887420989	file_copy_sync	d4b57797ae02bd80
-1295	7267	1729644808386612850	CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o	392b48cdd800d63b
-145	1252	1729644808334613888	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-1252	7292	1729644808357613429	CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o	eb2d0b90f3596f3c
-145	1252	1729644808334613888	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/timestamp	cd9887035fe46723
-145	1252	1729644808334613888	file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-86	643	1729645828874585054	build.ninja	bb6a5cb2a2d8d163
-1268	7391	1729644808373613111	CMakeFiles/file_copy_sync.dir/main.cpp.o	923e210bbcf61f2b
-7292	10501	1729644814398492023	CMakeFiles/file_copy_sync.dir/settings.cpp.o	b41a5b276434f2ce
-145	1252	1729644808334613888	file_copy_sync_autogen/timestamp	cd9887035fe46723
-112	880	1729645828874585054	build.ninja	bb6a5cb2a2d8d163
-2	221	1729645828950584057	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
-226	291	1729645829176581094	file_copy_sync_autogen/timestamp	cd9887035fe46723
-226	291	1729645829176581094	file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-226	291	1729645829176581094	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/timestamp	cd9887035fe46723
-226	291	1729645829176581094	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
-291	3526	1729645829241580241	CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o	c1712e5ce56e9f3c
-291	4438	1729645829241580241	CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o	392b48cdd800d63b
-4438	5034	1729645833389525771	file_copy_sync	d4b57797ae02bd80
->>>>>>> devB
+358	2300	1730212104270398389	file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
+2310	11066	1730212104303398706	CMakeFiles/file_copy_sync.dir/main.cpp.o	923e210bbcf61f2b
+11591	15373	1730212113584487556	CMakeFiles/file_copy_sync.dir/settings.cpp.o	b41a5b276434f2ce
+15286	17786	1730212117278522917	CMakeFiles/file_copy_sync.dir/taskmanager.cpp.o	211accca4920f14d
+358	2300	1730212104270398389	file_copy_sync_autogen/timestamp	cd9887035fe46723
+112	880	1730213713808404733	build.ninja	bb6a5cb2a2d8d163
+12195	16088	1730212114188493338	CMakeFiles/file_copy_sync.dir/syncmanager.cpp.o	c1712e5ce56e9f3c
+4	342	1730212101992376579	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/cmake.verify_globs	967eeb267bd3a6d6
+11066	15286	1730212113058482521	CMakeFiles/file_copy_sync.dir/backupmanager.cpp.o	40ae1f6b676edcb7
+17786	18210	1730212119779546858	file_copy_sync	18bd2fe955ea627a
+2314	12194	1730212104307398744	CMakeFiles/file_copy_sync.dir/mainwindow.cpp.o	392b48cdd800d63b
+358	2300	1730212104270398389	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp	cd9887035fe46723
+2301	11591	1730212104293398609	CMakeFiles/file_copy_sync.dir/file_copy_sync_autogen/mocs_compilation.cpp.o	eb2d0b90f3596f3c
+358	2300	1730212104270398389	/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/timestamp	cd9887035fe46723

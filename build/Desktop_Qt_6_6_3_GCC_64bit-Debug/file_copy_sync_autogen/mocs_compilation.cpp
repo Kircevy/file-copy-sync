@@ -2,3 +2,4 @@
 #include "EWIEGA46WW/moc_backupmanager.cpp"
 #include "EWIEGA46WW/moc_mainwindow.cpp"
 #include "EWIEGA46WW/moc_syncmanager.cpp"
+#include "EWIEGA46WW/moc_taskmanager.cpp"

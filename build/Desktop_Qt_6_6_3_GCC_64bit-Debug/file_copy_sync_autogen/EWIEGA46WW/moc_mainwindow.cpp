@@ -48,14 +48,23 @@ constexpr auto qt_meta_stringdata_CLASSMainWindowENDCLASS = QtMocHelpers::string
     "onAutoBackupTimer",
     "updateProgress",
     "progress",
+    "updateSyncProgress",
     "onAutoBackupCheckBoxToggled",
     "checked",
     "synconBrowseSource",
-    "synconBrowseTarget"
+    "synconBrowseTarget",
+    "onBackupLogMessage",
+    "message",
+    "onSyncLogMessage",
+    "onCreateTaskButtonClicked",
+    "onTaskTypeSelected",
+    "index",
+    "startAllTaskButtonClicked",
+    "onStartTaskButtonClicked"
 );
 #else  // !QT_MOC_HAS_STRING_DATA
 struct qt_meta_stringdata_CLASSMainWindowENDCLASS_t {
-    uint offsetsAndSizes[26];
+    uint offsetsAndSizes[44];
     char stringdata0[11];
     char stringdata1[15];
     char stringdata2[1];
@@ -65,10 +74,19 @@ struct qt_meta_stringdata_CLASSMainWindowENDCLASS_t {
     char stringdata6[18];
     char stringdata7[15];
     char stringdata8[9];
-    char stringdata9[28];
-    char stringdata10[8];
-    char stringdata11[19];
+    char stringdata9[19];
+    char stringdata10[28];
+    char stringdata11[8];
     char stringdata12[19];
+    char stringdata13[19];
+    char stringdata14[19];
+    char stringdata15[8];
+    char stringdata16[17];
+    char stringdata17[26];
+    char stringdata18[19];
+    char stringdata19[6];
+    char stringdata20[26];
+    char stringdata21[25];
 };
 #define QT_MOC_LITERAL(ofs, len) \
     uint(sizeof(qt_meta_stringdata_CLASSMainWindowENDCLASS_t::offsetsAndSizes) + ofs), len 
@@ -83,10 +101,19 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSMainWindowENDCLASS_t qt_meta_st
         QT_MOC_LITERAL(84, 17),  // "onAutoBackupTimer"
         QT_MOC_LITERAL(102, 14),  // "updateProgress"
         QT_MOC_LITERAL(117, 8),  // "progress"
-        QT_MOC_LITERAL(126, 27),  // "onAutoBackupCheckBoxToggled"
-        QT_MOC_LITERAL(154, 7),  // "checked"
-        QT_MOC_LITERAL(162, 18),  // "synconBrowseSource"
-        QT_MOC_LITERAL(181, 18)   // "synconBrowseTarget"
+        QT_MOC_LITERAL(126, 18),  // "updateSyncProgress"
+        QT_MOC_LITERAL(145, 27),  // "onAutoBackupCheckBoxToggled"
+        QT_MOC_LITERAL(173, 7),  // "checked"
+        QT_MOC_LITERAL(181, 18),  // "synconBrowseSource"
+        QT_MOC_LITERAL(200, 18),  // "synconBrowseTarget"
+        QT_MOC_LITERAL(219, 18),  // "onBackupLogMessage"
+        QT_MOC_LITERAL(238, 7),  // "message"
+        QT_MOC_LITERAL(246, 16),  // "onSyncLogMessage"
+        QT_MOC_LITERAL(263, 25),  // "onCreateTaskButtonClicked"
+        QT_MOC_LITERAL(289, 18),  // "onTaskTypeSelected"
+        QT_MOC_LITERAL(308, 5),  // "index"
+        QT_MOC_LITERAL(314, 25),  // "startAllTaskButtonClicked"
+        QT_MOC_LITERAL(340, 24)   // "onStartTaskButtonClicked"
     },
     "MainWindow",
     "onBrowseSource",
@@ -97,10 +124,19 @@ Q_CONSTINIT static const qt_meta_stringdata_CLASSMainWindowENDCLASS_t qt_meta_st
     "onAutoBackupTimer",
     "updateProgress",
     "progress",
+    "updateSyncProgress",
     "onAutoBackupCheckBoxToggled",
     "checked",
     "synconBrowseSource",
-    "synconBrowseTarget"
+    "synconBrowseTarget",
+    "onBackupLogMessage",
+    "message",
+    "onSyncLogMessage",
+    "onCreateTaskButtonClicked",
+    "onTaskTypeSelected",
+    "index",
+    "startAllTaskButtonClicked",
+    "onStartTaskButtonClicked"
 };
 #undef QT_MOC_LITERAL
 #endif // !QT_MOC_HAS_STRING_DATA
@@ -112,7 +148,7 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSMainWindowENDCLASS[] = {
       12,       // revision
        0,       // classname
        0,    0, // classinfo
-       9,   14, // methods
+      16,   14, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -120,15 +156,22 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSMainWindowENDCLASS[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags, initial metatype offsets
-       1,    0,   68,    2, 0x08,    1 /* Private */,
-       3,    0,   69,    2, 0x08,    2 /* Private */,
-       4,    0,   70,    2, 0x08,    3 /* Private */,
-       5,    0,   71,    2, 0x08,    4 /* Private */,
-       6,    0,   72,    2, 0x08,    5 /* Private */,
-       7,    1,   73,    2, 0x08,    6 /* Private */,
-       9,    1,   76,    2, 0x08,    8 /* Private */,
-      11,    0,   79,    2, 0x08,   10 /* Private */,
-      12,    0,   80,    2, 0x08,   11 /* Private */,
+       1,    0,  110,    2, 0x08,    1 /* Private */,
+       3,    0,  111,    2, 0x08,    2 /* Private */,
+       4,    0,  112,    2, 0x08,    3 /* Private */,
+       5,    0,  113,    2, 0x08,    4 /* Private */,
+       6,    0,  114,    2, 0x08,    5 /* Private */,
+       7,    1,  115,    2, 0x08,    6 /* Private */,
+       9,    1,  118,    2, 0x08,    8 /* Private */,
+      10,    1,  121,    2, 0x08,   10 /* Private */,
+      12,    0,  124,    2, 0x08,   12 /* Private */,
+      13,    0,  125,    2, 0x08,   13 /* Private */,
+      14,    1,  126,    2, 0x08,   14 /* Private */,
+      16,    1,  129,    2, 0x08,   16 /* Private */,
+      17,    0,  132,    2, 0x08,   18 /* Private */,
+      18,    1,  133,    2, 0x08,   19 /* Private */,
+      20,    0,  136,    2, 0x08,   21 /* Private */,
+      21,    0,  137,    2, 0x08,   22 /* Private */,
 
  // slots: parameters
     QMetaType::Void,
@@ -137,7 +180,14 @@ Q_CONSTINIT static const uint qt_meta_data_CLASSMainWindowENDCLASS[] = {
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void, QMetaType::Int,    8,
-    QMetaType::Void, QMetaType::Bool,   10,
+    QMetaType::Void, QMetaType::Int,    8,
+    QMetaType::Void, QMetaType::Bool,   11,
+    QMetaType::Void,
+    QMetaType::Void,
+    QMetaType::Void, QMetaType::QString,   15,
+    QMetaType::Void, QMetaType::QString,   15,
+    QMetaType::Void,
+    QMetaType::Void, QMetaType::Int,   19,
     QMetaType::Void,
     QMetaType::Void,
 
@@ -166,12 +216,30 @@ Q_CONSTINIT const QMetaObject MainWindow::staticMetaObject = { {
         // method 'updateProgress'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         QtPrivate::TypeAndForceComplete<int, std::false_type>,
+        // method 'updateSyncProgress'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<int, std::false_type>,
         // method 'onAutoBackupCheckBoxToggled'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         QtPrivate::TypeAndForceComplete<bool, std::false_type>,
         // method 'synconBrowseSource'
         QtPrivate::TypeAndForceComplete<void, std::false_type>,
         // method 'synconBrowseTarget'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onBackupLogMessage'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'onSyncLogMessage'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
+        // method 'onCreateTaskButtonClicked'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onTaskTypeSelected'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        QtPrivate::TypeAndForceComplete<int, std::false_type>,
+        // method 'startAllTaskButtonClicked'
+        QtPrivate::TypeAndForceComplete<void, std::false_type>,
+        // method 'onStartTaskButtonClicked'
         QtPrivate::TypeAndForceComplete<void, std::false_type>
     >,
     nullptr
@@ -189,9 +257,16 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 3: _t->onSyncButtonClicked(); break;
         case 4: _t->onAutoBackupTimer(); break;
         case 5: _t->updateProgress((*reinterpret_cast< std::add_pointer_t<int>>(_a[1]))); break;
-        case 6: _t->onAutoBackupCheckBoxToggled((*reinterpret_cast< std::add_pointer_t<bool>>(_a[1]))); break;
-        case 7: _t->synconBrowseSource(); break;
-        case 8: _t->synconBrowseTarget(); break;
+        case 6: _t->updateSyncProgress((*reinterpret_cast< std::add_pointer_t<int>>(_a[1]))); break;
+        case 7: _t->onAutoBackupCheckBoxToggled((*reinterpret_cast< std::add_pointer_t<bool>>(_a[1]))); break;
+        case 8: _t->synconBrowseSource(); break;
+        case 9: _t->synconBrowseTarget(); break;
+        case 10: _t->onBackupLogMessage((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 11: _t->onSyncLogMessage((*reinterpret_cast< std::add_pointer_t<QString>>(_a[1]))); break;
+        case 12: _t->onCreateTaskButtonClicked(); break;
+        case 13: _t->onTaskTypeSelected((*reinterpret_cast< std::add_pointer_t<int>>(_a[1]))); break;
+        case 14: _t->startAllTaskButtonClicked(); break;
+        case 15: _t->onStartTaskButtonClicked(); break;
         default: ;
         }
     }
@@ -216,13 +291,13 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 9)
+        if (_id < 16)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 9;
+        _id -= 16;
     } else if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 9)
+        if (_id < 16)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 9;
+        _id -= 16;
     }
     return _id;
 }

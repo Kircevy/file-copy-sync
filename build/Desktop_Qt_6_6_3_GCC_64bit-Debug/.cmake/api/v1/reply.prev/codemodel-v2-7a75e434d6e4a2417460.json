@@ -7,7 +7,11 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
+<<<<<<<< HEAD:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply.prev/codemodel-v2-904948f57ab4fded51b5.json
 					"jsonFile" : "directory-.-Debug-b5a3b7b147b8f0e8f600.json",
+========
+					"jsonFile" : "directory-.-Debug-9b8a677413901f58d1c5.json",
+>>>>>>>> devC:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply/codemodel-v2-7a75e434d6e4a2417460.json
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +48,11 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "file_copy_sync::@6890427a1f51a3e7e1df",
+<<<<<<<< HEAD:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply.prev/codemodel-v2-904948f57ab4fded51b5.json
 					"jsonFile" : "target-file_copy_sync-Debug-2f20e1c6f9287460d639.json",
+========
+					"jsonFile" : "target-file_copy_sync-Debug-0f3841cb2fc56a749080.json",
+>>>>>>>> devC:build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.cmake/api/v1/reply/codemodel-v2-7a75e434d6e4a2417460.json
 					"name" : "file_copy_sync",
 					"projectIndex" : 0
 				},

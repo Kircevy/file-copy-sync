@@ -395,6 +395,12 @@
 			"MU",
 			"EWIEGA46WW/moc_syncmanager.cpp",
 			null
+		],
+		[
+			"/home/kirvecy/qt-Project/file_copy_sync/taskmanager.h",
+			"MU",
+			"EWIEGA46WW/moc_taskmanager.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -463,7 +469,8 @@
 		[ "/home/kirvecy/qt-Project/file_copy_sync/main.cpp", "MU", null ],
 		[ "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp", "MU", null ],
 		[ "/home/kirvecy/qt-Project/file_copy_sync/settings.cpp", "MU", null ],
-		[ "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp", "MU", null ]
+		[ "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp", "MU", null ],
+		[ "/home/kirvecy/qt-Project/file_copy_sync/taskmanager.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
