@@ -19,4 +19,3 @@ int main(int argc, char *argv[]) {
     // 启动事件循环
     return app.exec();
 }
-

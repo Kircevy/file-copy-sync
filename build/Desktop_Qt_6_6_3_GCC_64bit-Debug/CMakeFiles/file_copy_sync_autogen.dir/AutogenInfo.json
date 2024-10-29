@@ -373,9 +373,27 @@
 	"HEADERS" : 
 	[
 		[
+			"/home/kirvecy/qt-Project/file_copy_sync/backupmanager.h",
+			"MU",
+			"EWIEGA46WW/moc_backupmanager.cpp",
+			null
+		],
+		[
 			"/home/kirvecy/qt-Project/file_copy_sync/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
+			null
+		],
+		[
+			"/home/kirvecy/qt-Project/file_copy_sync/settings.h",
+			"MU",
+			"EWIEGA46WW/moc_settings.cpp",
+			null
+		],
+		[
+			"/home/kirvecy/qt-Project/file_copy_sync/syncmanager.h",
+			"MU",
+			"EWIEGA46WW/moc_syncmanager.cpp",
 			null
 		]
 	],
@@ -437,8 +455,15 @@
 	"SETTINGS_FILE" : "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/file_copy_sync_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"/home/kirvecy/qt-Project/file_copy_sync/backupmanager.cpp",
+			"MU",
+			null
+		],
 		[ "/home/kirvecy/qt-Project/file_copy_sync/main.cpp", "MU", null ],
-		[ "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp", "MU", null ]
+		[ "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp", "MU", null ],
+		[ "/home/kirvecy/qt-Project/file_copy_sync/settings.cpp", "MU", null ],
+		[ "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

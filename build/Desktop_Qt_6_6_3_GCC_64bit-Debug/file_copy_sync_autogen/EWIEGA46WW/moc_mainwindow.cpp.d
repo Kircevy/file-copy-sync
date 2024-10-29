@@ -1,5 +1,12 @@
 /home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_mainwindow.cpp: /home/kirvecy/qt-Project/file_copy_sync/mainwindow.h \
   /home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/moc_predefs.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QCryptographicHash \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QObject \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QSettings \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QString \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QTime \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QTimer \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/QVector \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20functional.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20memory.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/q20type_traits.h \
@@ -13,11 +20,13 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qatomic.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qatomic_cxx11.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbasicatomic.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbasictimer.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbindingstorage.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbytearray.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbytearraylist.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcalendar.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qchar.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcompare.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcompare_impl.h \
@@ -28,10 +37,16 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcontainerinfo.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcontainertools_impl.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qcryptographichash.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdatastream.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdatetime.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdebug.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qdir.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfile.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfiledevice.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfileinfo.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qflags.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qfloat16.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qforeach.h \
@@ -42,12 +57,14 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qglobalstatic.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qhash.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiodevice.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiodevicebase.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiterable.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qiterator.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qlatin1stringview.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qline.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qlist.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qlocale.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qlogging.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qmalloc.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qmap.h \
@@ -68,9 +85,11 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qprocessordetection.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qrect.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qrefcount.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qregularexpression.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qscopedpointer.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qscopeguard.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qset.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qsettings.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qshareddata.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qshareddata_impl.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qsharedpointer.h \
@@ -98,6 +117,8 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtextstream.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtimer.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtimezone.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtmetamacros.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtnoop.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
@@ -108,9 +129,11 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtversionchecks.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtypeinfo.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qtypes.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qurl.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qutf8stringview.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qvariant.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qvector.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qversiontagging.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtCore/qxptype_traits.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qaction.h \
@@ -126,25 +149,56 @@
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qkeysequence.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpaintdevice.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpalette.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpen.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpixelformat.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpixmap.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qpolygon.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qregion.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qrgb.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qrgba64.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtextcursor.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtextdocument.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtextformat.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtextoption.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtgui-config.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtguiexports.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtguiglobal.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qtransform.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qvalidator.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QCheckBox \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QFileDialog \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QLineEdit \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QMainWindow \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QProgressBar \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QPushButton \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QSpinBox \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QTimeEdit \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/QVBoxLayout \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractbutton.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qabstractspinbox.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qboxlayout.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qcheckbox.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qdatetimeedit.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qdialog.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qfiledialog.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qframe.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qgridlayout.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlayout.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlayoutitem.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qlineedit.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qmainwindow.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qprogressbar.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qpushbutton.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qspinbox.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtabwidget.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
   /home/kirvecy/Qt/6.6.3/gcc_64/include/QtWidgets/qwidget.h \
+  /home/kirvecy/qt-Project/file_copy_sync/backupmanager.h \
+  /home/kirvecy/qt-Project/file_copy_sync/settings.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
@@ -162,10 +216,13 @@
   /usr/include/c++/11/bits/allocator.h \
   /usr/include/c++/11/bits/atomic_base.h \
   /usr/include/c++/11/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/11/bits/basic_ios.h \
+  /usr/include/c++/11/bits/basic_ios.tcc \
   /usr/include/c++/11/bits/basic_string.h \
   /usr/include/c++/11/bits/basic_string.tcc \
   /usr/include/c++/11/bits/char_traits.h \
   /usr/include/c++/11/bits/charconv.h \
+  /usr/include/c++/11/bits/codecvt.h \
   /usr/include/c++/11/bits/concept_check.h \
   /usr/include/c++/11/bits/cpp_type_traits.h \
   /usr/include/c++/11/bits/cxxabi_forced.h \
@@ -175,6 +232,10 @@
   /usr/include/c++/11/bits/exception.h \
   /usr/include/c++/11/bits/exception_defines.h \
   /usr/include/c++/11/bits/exception_ptr.h \
+  /usr/include/c++/11/bits/fs_dir.h \
+  /usr/include/c++/11/bits/fs_fwd.h \
+  /usr/include/c++/11/bits/fs_ops.h \
+  /usr/include/c++/11/bits/fs_path.h \
   /usr/include/c++/11/bits/functexcept.h \
   /usr/include/c++/11/bits/functional_hash.h \
   /usr/include/c++/11/bits/hash_bytes.h \
@@ -182,25 +243,34 @@
   /usr/include/c++/11/bits/hashtable_policy.h \
   /usr/include/c++/11/bits/invoke.h \
   /usr/include/c++/11/bits/ios_base.h \
+  /usr/include/c++/11/bits/istream.tcc \
   /usr/include/c++/11/bits/list.tcc \
   /usr/include/c++/11/bits/locale_classes.h \
   /usr/include/c++/11/bits/locale_classes.tcc \
+  /usr/include/c++/11/bits/locale_conv.h \
+  /usr/include/c++/11/bits/locale_facets.h \
+  /usr/include/c++/11/bits/locale_facets.tcc \
+  /usr/include/c++/11/bits/locale_facets_nonio.h \
+  /usr/include/c++/11/bits/locale_facets_nonio.tcc \
   /usr/include/c++/11/bits/localefwd.h \
   /usr/include/c++/11/bits/memoryfwd.h \
   /usr/include/c++/11/bits/move.h \
   /usr/include/c++/11/bits/nested_exception.h \
   /usr/include/c++/11/bits/node_handle.h \
+  /usr/include/c++/11/bits/ostream.tcc \
   /usr/include/c++/11/bits/ostream_insert.h \
   /usr/include/c++/11/bits/parse_numbers.h \
   /usr/include/c++/11/bits/postypes.h \
   /usr/include/c++/11/bits/predefined_ops.h \
   /usr/include/c++/11/bits/ptr_traits.h \
+  /usr/include/c++/11/bits/quoted_string.h \
   /usr/include/c++/11/bits/range_access.h \
   /usr/include/c++/11/bits/refwrap.h \
   /usr/include/c++/11/bits/shared_ptr.h \
   /usr/include/c++/11/bits/shared_ptr_atomic.h \
   /usr/include/c++/11/bits/shared_ptr_base.h \
   /usr/include/c++/11/bits/specfun.h \
+  /usr/include/c++/11/bits/sstream.tcc \
   /usr/include/c++/11/bits/std_abs.h \
   /usr/include/c++/11/bits/std_function.h \
   /usr/include/c++/11/bits/stl_algo.h \
@@ -239,6 +309,7 @@
   /usr/include/c++/11/climits \
   /usr/include/c++/11/clocale \
   /usr/include/c++/11/cmath \
+  /usr/include/c++/11/codecvt \
   /usr/include/c++/11/cstddef \
   /usr/include/c++/11/cstdint \
   /usr/include/c++/11/cstdio \
@@ -246,6 +317,7 @@
   /usr/include/c++/11/cstring \
   /usr/include/c++/11/ctime \
   /usr/include/c++/11/cwchar \
+  /usr/include/c++/11/cwctype \
   /usr/include/c++/11/debug/assertions.h \
   /usr/include/c++/11/debug/debug.h \
   /usr/include/c++/11/exception \
@@ -257,22 +329,30 @@
   /usr/include/c++/11/ext/numeric_traits.h \
   /usr/include/c++/11/ext/string_conversions.h \
   /usr/include/c++/11/ext/type_traits.h \
+  /usr/include/c++/11/filesystem \
   /usr/include/c++/11/functional \
   /usr/include/c++/11/initializer_list \
+  /usr/include/c++/11/iomanip \
+  /usr/include/c++/11/ios \
   /usr/include/c++/11/iosfwd \
+  /usr/include/c++/11/iostream \
+  /usr/include/c++/11/istream \
   /usr/include/c++/11/iterator \
   /usr/include/c++/11/limits \
   /usr/include/c++/11/list \
+  /usr/include/c++/11/locale \
   /usr/include/c++/11/map \
   /usr/include/c++/11/memory \
   /usr/include/c++/11/new \
   /usr/include/c++/11/numeric \
   /usr/include/c++/11/optional \
+  /usr/include/c++/11/ostream \
   /usr/include/c++/11/pstl/execution_defs.h \
   /usr/include/c++/11/pstl/glue_algorithm_defs.h \
   /usr/include/c++/11/pstl/glue_memory_defs.h \
   /usr/include/c++/11/pstl/glue_numeric_defs.h \
   /usr/include/c++/11/ratio \
+  /usr/include/c++/11/sstream \
   /usr/include/c++/11/stdexcept \
   /usr/include/c++/11/streambuf \
   /usr/include/c++/11/string \
@@ -298,12 +378,16 @@
   /usr/include/c++/11/variant \
   /usr/include/c++/11/vector \
   /usr/include/ctype.h \
+  /usr/include/dirent.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
+  /usr/include/fcntl.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
+  /usr/include/libintl.h \
   /usr/include/limits.h \
   /usr/include/linux/errno.h \
+  /usr/include/linux/falloc.h \
   /usr/include/linux/limits.h \
   /usr/include/locale.h \
   /usr/include/pthread.h \
@@ -315,34 +399,49 @@
   /usr/include/string.h \
   /usr/include/strings.h \
   /usr/include/time.h \
+  /usr/include/unistd.h \
   /usr/include/wchar.h \
+  /usr/include/wctype.h \
   /usr/include/x86_64-linux-gnu/asm/errno.h \
   /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
   /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/confname.h \
   /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
+  /usr/include/x86_64-linux-gnu/bits/dirent.h \
+  /usr/include/x86_64-linux-gnu/bits/dirent_ext.h \
   /usr/include/x86_64-linux-gnu/bits/endian.h \
   /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/environments.h \
   /usr/include/x86_64-linux-gnu/bits/errno.h \
+  /usr/include/x86_64-linux-gnu/bits/fcntl-linux.h \
+  /usr/include/x86_64-linux-gnu/bits/fcntl.h \
   /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
   /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_posix.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/local_lim.h \
   /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
   /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
   /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
   /usr/include/x86_64-linux-gnu/bits/sched.h \
   /usr/include/x86_64-linux-gnu/bits/select.h \
   /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+  /usr/include/x86_64-linux-gnu/bits/stat.h \
+  /usr/include/x86_64-linux-gnu/bits/statx-generic.h \
+  /usr/include/x86_64-linux-gnu/bits/statx.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
   /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
   /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
   /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
   /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_stat.h \
   /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
   /usr/include/x86_64-linux-gnu/bits/time.h \
   /usr/include/x86_64-linux-gnu/bits/time64.h \
@@ -365,8 +464,11 @@
   /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_iovec.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_statx.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_statx_timestamp.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
@@ -376,9 +478,11 @@
   /usr/include/x86_64-linux-gnu/bits/typesizes.h \
   /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
   /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
   /usr/include/x86_64-linux-gnu/bits/waitflags.h \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
   /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/atomic_word.h \
@@ -386,14 +490,19 @@
   /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/11/bits/ctype_base.h \
+  /usr/include/x86_64-linux-gnu/c++/11/bits/ctype_inline.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/error_constants.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/gthr-default.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/11/bits/messages_members.h \
   /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/11/bits/time_members.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
   /usr/include/x86_64-linux-gnu/sys/cdefs.h \
   /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/stat.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/llvm-14/lib/clang/14.0.0/include/__stddef_max_align_t.h \
   /usr/lib/llvm-14/lib/clang/14.0.0/include/stdarg.h \

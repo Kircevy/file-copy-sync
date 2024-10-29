@@ -41,11 +41,15 @@ endif()
 # _directory_contents at /home/kirvecy/Qt/6.6.3/gcc_64/lib/cmake/Qt6LinguistTools/Qt6LinguistToolsMacros.cmake:55 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/kirvecy/qt-Project/file_copy_sync/*.cpp")
 set(OLD_GLOB
+  "/home/kirvecy/qt-Project/file_copy_sync/backupmanager.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/CMakeFiles/3.29.3/CompilerIdCXX/CMakeCXXCompilerId.cpp"
+  "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_backupmanager.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/EWIEGA46WW/moc_mainwindow.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/mocs_compilation.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/main.cpp"
   "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.cpp"
+  "/home/kirvecy/qt-Project/file_copy_sync/settings.cpp"
+  "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
@@ -64,9 +68,12 @@ endif()
 # _directory_contents at /home/kirvecy/Qt/6.6.3/gcc_64/lib/cmake/Qt6LinguistTools/Qt6LinguistToolsMacros.cmake:55 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/kirvecy/qt-Project/file_copy_sync/*.h")
 set(OLD_GLOB
+  "/home/kirvecy/qt-Project/file_copy_sync/backupmanager.h"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/include/ui_mainwindow.h"
   "/home/kirvecy/qt-Project/file_copy_sync/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/file_copy_sync_autogen/moc_predefs.h"
   "/home/kirvecy/qt-Project/file_copy_sync/mainwindow.h"
+  "/home/kirvecy/qt-Project/file_copy_sync/settings.h"
+  "/home/kirvecy/qt-Project/file_copy_sync/syncmanager.h"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
